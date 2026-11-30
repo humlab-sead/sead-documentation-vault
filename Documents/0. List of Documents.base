@@ -18,4 +18,4 @@ views:
         direction: ASC
     columnSize:
       note.target_audience: 129
-      note.goal: 218
+      note.goal: 363

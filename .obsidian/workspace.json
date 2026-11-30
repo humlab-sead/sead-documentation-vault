@@ -196,7 +196,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -211,16 +212,16 @@
       "templates:Insert template": false
     }
   },
-  "active": "20048339d6c5ce1a",
+  "active": "f7219cd9a520f264",
   "lastOpenFiles": [
+    "Documents/sead_documentation_vault.md",
+    "Documents/0. List of Documents.base",
     "Documents/current TEAM documentation folder/shape_shifter_pipeline.vsdx.md",
     "Documents/current TEAM documentation folder/Design",
-    "Documents/0. List of Documents.base",
     "Documents/current TEAM documentation folder/sead_model.vsdx, -.pdf, - .png, etc..md",
     "Documents/current TEAM documentation folder/to turn into cards.md",
     "Documents/current TEAM documentation folder/sead_data_submission_model.vsdx, -.svg, -pdf.md",
     "Documents/current TEAM documentation folder/sead_identity_service.vsdx.md",
-    "Documents/current TEAM documentation folder/sead_documentation_vault.md",
     "Published papers/Strucke data paper.md",
     "Vault Metadata/Templates/Document Template.md",
     "Documents/current TEAM documentation folder/sead_change_control_20241209.pptx.md",
