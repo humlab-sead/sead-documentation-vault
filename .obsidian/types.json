@@ -5,6 +5,7 @@
     "tags": "tags",
     "target_audience": "multitext",
     "document owners": "multitext",
-    "status": "text"
+    "status": "text",
+    "file_type": "multitext"
   }
 }

@@ -11,14 +11,13 @@
             "id": "20048339d6c5ce1a",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "bases",
               "state": {
-                "file": "Vault Metadata/SEAD Documentation Obsidian Vault.md",
-                "mode": "source",
-                "source": false
+                "file": "Documents/0. List of Documents.base",
+                "viewName": "View"
               },
-              "icon": "lucide-file",
-              "title": "SEAD Documentation Obsidian Vault"
+              "icon": "lucide-table",
+              "title": "0. List of Documents"
             }
           }
         ]
@@ -83,7 +82,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 211.5
+    "width": 415.5
   },
   "right": {
     "id": "48ce1d49b45dc707",
@@ -186,19 +185,18 @@
             "state": {
               "type": "file-properties",
               "state": {
-                "file": "Vault Metadata/SEAD Documentation Obsidian Vault.md"
+                "file": "Documents/0. List of Documents.base"
               },
               "icon": "lucide-info",
               "title": "File properties"
             }
           }
         ],
-        "currentTab": 6
+        "currentTab": 3
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -215,7 +213,24 @@
   },
   "active": "20048339d6c5ce1a",
   "lastOpenFiles": [
+    "Documents/current TEAM documentation folder/shape_shifter_pipeline.vsdx.md",
+    "Documents/current TEAM documentation folder/Design",
+    "Documents/0. List of Documents.base",
+    "Documents/current TEAM documentation folder/sead_model.vsdx, -.pdf, - .png, etc..md",
+    "Documents/current TEAM documentation folder/to turn into cards.md",
+    "Documents/current TEAM documentation folder/sead_data_submission_model.vsdx, -.svg, -pdf.md",
+    "Documents/current TEAM documentation folder/sead_identity_service.vsdx.md",
+    "Documents/current TEAM documentation folder/sead_documentation_vault.md",
+    "Published papers/Strucke data paper.md",
+    "Vault Metadata/Templates/Document Template.md",
+    "Documents/current TEAM documentation folder/sead_change_control_20241209.pptx.md",
+    "Documents/current TEAM documentation folder/sead_data_submission_model.pdf.md",
+    "Documents/current TEAM documentation folder/SEAD Glossary.xlsx.md",
+    "Documents/current TEAM documentation folder/dokumentation in SEAD.docx.md",
+    "Documents/current TEAM documentation folder/arbodat_english.vsdx.md",
+    "Documents/current TEAM documentation folder/analysis_step_by_step.docx.md",
     "Diagrams/SEAD Documentation types.canvas",
+    "Documents/current TEAM documentation folder",
     "Vault Metadata/SEAD Documentation Obsidian Vault.md",
     "Target Audiences/governance.md",
     "Target Audiences/data_providers.md",
@@ -223,31 +238,18 @@
     "Target Audiences/technical.md",
     "Target Audiences/systems_maintenance.md",
     "Target Audiences/outreach.md",
-    "Vault Metadata/Templates/Document Template.md",
-    "Documents/0. List of Documents.base",
-    "Documents/dokumentation in SEAD.docx.md",
-    "Documents/Ritning1.vsdx.md",
-    "Documents/to turn into cards.md",
-    "Documents/Ritning.vsdx.md",
-    "Documents/Loop paragraph.loop.md",
-    "Documents/Logical - Overview_20250402.pdf.md",
-    "Documents/Logical - Overview.pdf.md",
-    "Documents/arbodat_english.vsdx.md",
-    "Documents/analysis_step_by_step.docx.md",
-    "Documents/sead_documentation_vault.md",
-    "Published papers/Strucke data paper.md",
+    "Documents/current TEAM documentation folder/Ritning1.vsdx.md",
+    "Documents/current TEAM documentation folder/Ritning.vsdx.md",
+    "Documents/current TEAM documentation folder/Loop paragraph.loop.md",
+    "Documents/current TEAM documentation folder/Logical - Overview_20250402.pdf.md",
     "Published papers",
-    "Vault Metadata/Templates/Audience Template.md",
     "Vault Metadata",
     "Diagrams",
-    "2026-11-17.md",
     "Vault Metadata/Z.Images/SEAD-logo-subtext.png",
     "Vault Metadata/Z.Images",
     "New folder",
     "SEAD-logo-subtext.png",
     "Vault Metadata/Templates",
-    "Welcome.md",
-    "Documents",
-    "Target Audiences"
+    "Documents"
   ]
 }

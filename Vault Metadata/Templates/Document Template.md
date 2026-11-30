@@ -5,6 +5,7 @@ location:
 document owners:
 file_type:
 status:
+category:
+created:
 ---
-> [!info]+
-
+> [!info]+ 

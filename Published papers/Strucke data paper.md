@@ -1,7 +1,7 @@
 ---
 target_audience: "[[users]]"
 short_citation: Lindgren et al. 2026
-location: https://doi.org/10.5334/joad.230
+url: https://doi.org/10.5334/joad.230
 document owners:
   - Ulf Strucke
   - Sakarias Lindgren

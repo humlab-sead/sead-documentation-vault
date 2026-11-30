@@ -11,6 +11,8 @@ views:
       - location
       - goal
       - document owners
+      - catagory
+      - status
     sort:
       - property: document owners
         direction: ASC

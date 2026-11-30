@@ -23,7 +23,7 @@
 		{"id":"d5031b07ba2f6688","type":"text","text":"# user documentation","x":120,"y":-447,"width":250,"height":60},
 		{"id":"4822f8a07f76e234","type":"text","text":"# conceptual documentation\n'[SEAD Concepts.vsdm](https://umeauniversity.sharepoint.com/:u:/r/sites/SEAD72/Shared%20Documents/Task%20force%20-%20Documentation/Models/sead_conceptual_model/SEAD%20Concepts.vsdm?d=wc026fa7c28f74af887a07b2c576570f6&csf=1&web=1&e=fynw1z)'","x":215,"y":-747,"width":250,"height":120},
 		{"id":"94dc7cee58e3c365","type":"file","file":"Target Audiences/governance.md","x":-1032,"y":-774,"width":305,"height":115,"color":"#ff8c00"},
-		{"id":"2681c2647990c805","type":"text","text":"# documentation guidelines\na document showing scope of needed documentation\n","x":-1823,"y":-1057,"width":555,"height":283},
+		{"id":"2681c2647990c805","type":"text","text":"# documentation guidelines\na document showing scope of needed documentation\n","x":-1823,"y":-1057,"width":403,"height":157},
 		{"id":"2ff5b2c1850ccb56","type":"file","file":"Target Audiences/data_providers.md","x":-1560,"y":-586,"width":347,"height":98,"color":"#e40303"}
 	],
 	"edges":[

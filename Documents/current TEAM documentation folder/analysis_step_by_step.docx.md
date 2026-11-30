@@ -3,7 +3,8 @@ target_audience:
 goal:
 location: Teams > SEAD > Task force > Documentation
 document owners:
-  - Marita
+category:
+created:
 ---
-> [!info]+ document started long ago and not finished
+> [!info]+
 
