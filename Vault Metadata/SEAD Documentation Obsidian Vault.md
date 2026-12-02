@@ -1,6 +1,6 @@
 This Obsidian Vault was created 2026-11-17 as a way to begin to organise SEAD's various documentation files so that we can determine what additional documentation, if any will be needed.
 
-- [ ] copy a summary of the target audience list, including only target group, and purpose, to take to the Monthly meeting 2026-12-02 for discussion
+- [x] copy a summary of the target audience list, including only target group, and purpose, to take to the Monthly meeting 2026-12-02 for discussion
 - [ ] create a list of needed core documents for each of these groups
 # Organisation Guideline (Target Audience)
 All Documentation will be tagged with respect to its target audience. We initially defined six target audiance groups:

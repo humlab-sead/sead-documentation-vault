@@ -11,13 +11,14 @@
             "id": "20048339d6c5ce1a",
             "type": "leaf",
             "state": {
-              "type": "bases",
+              "type": "markdown",
               "state": {
-                "file": "Documents/0. List of Documents.base",
-                "viewName": "View"
+                "file": "Target Audiences/outreach.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-table",
-              "title": "0. List of Documents"
+              "icon": "lucide-file",
+              "title": "outreach"
             }
           }
         ]
@@ -82,7 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 415.5
+    "width": 200
   },
   "right": {
     "id": "48ce1d49b45dc707",
@@ -185,19 +186,18 @@
             "state": {
               "type": "file-properties",
               "state": {
-                "file": "Documents/0. List of Documents.base"
+                "file": "Target Audiences/outreach.md"
               },
               "icon": "lucide-info",
               "title": "File properties"
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 6
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -212,10 +212,15 @@
       "templates:Insert template": false
     }
   },
-  "active": "f7219cd9a520f264",
+  "active": "20048339d6c5ce1a",
   "lastOpenFiles": [
-    "Documents/sead_documentation_vault.md",
+    "Target Audiences/governance.md",
+    "Target Audiences/data_providers.md",
+    "Vault Metadata/Templates/Audience Template.md",
+    "Diagrams/SEAD Documentation types.canvas",
+    "Vault Metadata/SEAD Documentation Obsidian Vault.md",
     "Documents/0. List of Documents.base",
+    "Documents/sead_documentation_vault.md",
     "Documents/current TEAM documentation folder/shape_shifter_pipeline.vsdx.md",
     "Documents/current TEAM documentation folder/Design",
     "Documents/current TEAM documentation folder/sead_model.vsdx, -.pdf, - .png, etc..md",
@@ -230,11 +235,7 @@
     "Documents/current TEAM documentation folder/dokumentation in SEAD.docx.md",
     "Documents/current TEAM documentation folder/arbodat_english.vsdx.md",
     "Documents/current TEAM documentation folder/analysis_step_by_step.docx.md",
-    "Diagrams/SEAD Documentation types.canvas",
     "Documents/current TEAM documentation folder",
-    "Vault Metadata/SEAD Documentation Obsidian Vault.md",
-    "Target Audiences/governance.md",
-    "Target Audiences/data_providers.md",
     "Target Audiences/users.md",
     "Target Audiences/technical.md",
     "Target Audiences/systems_maintenance.md",
