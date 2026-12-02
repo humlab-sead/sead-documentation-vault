@@ -1,7 +1,7 @@
-**ok draft, written by Co-pilot:**
+- [ ] get this one sorted first, so we have a place to point to for funding applications
 # Funding Bodies / Community Outreach
 ## Target Group
-Funding agencies, project partners, institutional stakeholders, managers, journalists, and the wider public.
+Funding agencies, project partners, institutional stakeholders, managers, journalists, Länsstrylsen, and the wider public.
 ## Purpose
 Explain the value, impact, scope, and achievements of SEAD in an accessible and non-technical manner.
 ## Typical Questions

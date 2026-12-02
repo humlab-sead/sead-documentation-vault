@@ -197,7 +197,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -214,12 +215,16 @@
   },
   "active": "20048339d6c5ce1a",
   "lastOpenFiles": [
+    "Diagrams/SEAD Documentation types.canvas",
+    "Vault Metadata/SEAD Documentation Obsidian Vault.md",
+    "Target Audiences/outreach.md",
+    "Target Audiences/users.md",
+    "Documents/0. List of Documents.base",
+    "Target Audiences/technical.md",
+    "Target Audiences/systems_maintenance.md",
     "Target Audiences/governance.md",
     "Target Audiences/data_providers.md",
     "Vault Metadata/Templates/Audience Template.md",
-    "Diagrams/SEAD Documentation types.canvas",
-    "Vault Metadata/SEAD Documentation Obsidian Vault.md",
-    "Documents/0. List of Documents.base",
     "Documents/sead_documentation_vault.md",
     "Documents/current TEAM documentation folder/shape_shifter_pipeline.vsdx.md",
     "Documents/current TEAM documentation folder/Design",
@@ -236,14 +241,9 @@
     "Documents/current TEAM documentation folder/arbodat_english.vsdx.md",
     "Documents/current TEAM documentation folder/analysis_step_by_step.docx.md",
     "Documents/current TEAM documentation folder",
-    "Target Audiences/users.md",
-    "Target Audiences/technical.md",
-    "Target Audiences/systems_maintenance.md",
-    "Target Audiences/outreach.md",
     "Documents/current TEAM documentation folder/Ritning1.vsdx.md",
     "Documents/current TEAM documentation folder/Ritning.vsdx.md",
     "Documents/current TEAM documentation folder/Loop paragraph.loop.md",
-    "Documents/current TEAM documentation folder/Logical - Overview_20250402.pdf.md",
     "Published papers",
     "Vault Metadata",
     "Diagrams",

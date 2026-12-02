@@ -2,6 +2,8 @@ This Obsidian Vault was created 2026-11-17 as a way to begin to organise SEAD's 
 
 - [x] copy a summary of the target audience list, including only target group, and purpose, to take to the Monthly meeting 2026-12-02 for discussion
 - [ ] create a list of needed core documents for each of these groups
+- [ ] determine which existing documents fill these needs
+- [ ] Ershad suggests stealing ideas from Neotoma Documentation web page
 # Organisation Guideline (Target Audience)
 All Documentation will be tagged with respect to its target audience. We initially defined six target audiance groups:
 1. [[data_providers]] Data Providers
