@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Target Audiences/outreach.md",
+                "file": "Documents/needed documents/SEAD Policies.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "outreach"
+              "title": "SEAD Policies"
             }
           }
         ]
@@ -213,11 +213,13 @@
       "templates:Insert template": false
     }
   },
-  "active": "20048339d6c5ce1a",
+  "active": "f7219cd9a520f264",
   "lastOpenFiles": [
+    "Documents/needed documents",
+    "Target Audiences/outreach.md",
+    "Documents/needed documents/SEAD Policies.md",
     "Diagrams/SEAD Documentation types.canvas",
     "Vault Metadata/SEAD Documentation Obsidian Vault.md",
-    "Target Audiences/outreach.md",
     "Target Audiences/users.md",
     "Documents/0. List of Documents.base",
     "Target Audiences/technical.md",
@@ -243,7 +245,6 @@
     "Documents/current TEAM documentation folder",
     "Documents/current TEAM documentation folder/Ritning1.vsdx.md",
     "Documents/current TEAM documentation folder/Ritning.vsdx.md",
-    "Documents/current TEAM documentation folder/Loop paragraph.loop.md",
     "Published papers",
     "Vault Metadata",
     "Diagrams",
